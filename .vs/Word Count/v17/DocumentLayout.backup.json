@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u73B0\u4EE3\u8F6F\u4EF6\u5DE5\u7A0B\\\u4E2A\u4EBA\u5B9E\u8DF5\u4F5C\u4E1A1\\Word Count\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84B4A3BB-9807-4ADB-9722-22E167AD5D13}|Word Count\\Word Count.vcxproj|D:\\\u73B0\u4EE3\u8F6F\u4EF6\u5DE5\u7A0B\\\u4E2A\u4EBA\u5B9E\u8DF5\u4F5C\u4E1A1\\Word Count\\Word Count\\WordCount.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{84B4A3BB-9807-4ADB-9722-22E167AD5D13}|Word Count\\Word Count.vcxproj|solutionrelative:Word Count\\WordCount.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WordCount.c",
+              "DocumentMoniker": "D:\\\u73B0\u4EE3\u8F6F\u4EF6\u5DE5\u7A0B\\\u4E2A\u4EBA\u5B9E\u8DF5\u4F5C\u4E1A1\\Word Count\\Word Count\\WordCount.c",
+              "RelativeDocumentMoniker": "Word Count\\WordCount.c",
+              "ToolTip": "D:\\\u73B0\u4EE3\u8F6F\u4EF6\u5DE5\u7A0B\\\u4E2A\u4EBA\u5B9E\u8DF5\u4F5C\u4E1A1\\Word Count\\Word Count\\WordCount.c",
+              "RelativeToolTip": "Word Count\\WordCount.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-18T05:12:50.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
